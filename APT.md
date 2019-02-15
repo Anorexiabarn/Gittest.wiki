@@ -1,4 +1,4 @@
 # Förklaring av apt 
 
 * apt update
-* apt updrade
+* apt upgrade
