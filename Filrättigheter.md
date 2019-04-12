@@ -1,0 +1,12 @@
+d rwx rwx rwx     r-read                      0-7
+i                 w-write             Chmod - UGA Filnamn 
+r                 x-executable        Chown - U:G --||--
+
+d rwx rwx rwx
+i  |   |   |
+r  U   G   A
+   s   r   l
+   e   o   l
+   r   u
+       p   
+  (7) (5) () 
