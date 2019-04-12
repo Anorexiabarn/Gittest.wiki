@@ -17,3 +17,5 @@ r  U   G   A
 * x - Executable
 * Chmod - UGA Filnamn (0-7)
 * Chown - U:G   --||--
+* man kommando - manualen för kommandot
+* -help (kommando) - visar hur kommandot fungerar
