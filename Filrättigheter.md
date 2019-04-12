@@ -16,4 +16,4 @@ r  U   G   A
 * w - Write
 * x - Executable
 * Chmod - UGA Filnamn (0-7)
-* Chown - U:G --||--
+* Chown - U:G   --||--
