@@ -10,3 +10,10 @@ r  U   G   A
    r   u
        p   
   (7) (5) () 
+
+* d - Dir
+* r - Read
+* w - Write
+* x - Executable
+* Chmod - UGA Filnamn (0-7)
+* Chown - U:G --||--
